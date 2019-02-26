@@ -15,3 +15,23 @@
     ```
 
 - Navigate to http://127.0.0.1:8080/
+
+- Enter a query
+
+    If your code has a main function, a good starting place is:
+
+    **Query**
+
+    ```
+    Containing
+      Layer "function"
+      Term "ident" "main"
+    ```
+
+    **Highlight**
+
+    ```
+    Term "ident" "main"
+    ```
+
+
