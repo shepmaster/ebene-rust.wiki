@@ -14,4 +14,4 @@
     yarn start
     ```
 
-- Navigate to http://localhost:8080/
+- Navigate to http://127.0.0.1:8080/
